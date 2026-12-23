@@ -20,13 +20,13 @@ function Home({ onNavigate }) {
             <div className="about-intro">
               <p className="about-label">Welcome to my portfolio</p>
               <h2 className="about-title">
-                Lead Engineer | Machine Learning Engineer
+                Senior AI Software Engineer
               </h2>
             </div>
             
             <p className="about-description">
-              Lead Engineer at SolaneCode building a live restaurant AI phone receptionist SaaS,
-              and Machine Learning Engineer at Brandifies.
+              Senior AI Software Engineer at SloanCode, building a live AI phone receptionist SaaS
+              for New York restaurants and home services. Previously Machine Learning Engineer at Brandifies.
               {' '}
               Focused on competitive programming, voice AI, robotics, and applied ML.
               As a three-time ICPC regionalist with 1000+ problems solved, I combine
@@ -146,6 +146,9 @@ function Home({ onNavigate }) {
             </a>
             <a href="https://www.linkedin.com/in/samim-reza/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
               <i className="fab fa-linkedin"></i>
+            </a>
+            <a href="https://scholar.google.com/citations?user=c9mr5TIAAAAJ" target="_blank" rel="noopener noreferrer" aria-label="Google Scholar">
+              <i className="fas fa-graduation-cap"></i>
             </a>
           </div>
           

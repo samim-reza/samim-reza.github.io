@@ -96,6 +96,9 @@ function Header({ onNavigate, activePanel }) {
           <a href="https://www.linkedin.com/in/samim-reza/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
             <i className="fab fa-linkedin"></i>
           </a>
+          <a href="https://scholar.google.com/citations?user=c9mr5TIAAAAJ" target="_blank" rel="noopener noreferrer" aria-label="Google Scholar">
+            <i className="fas fa-graduation-cap"></i>
+          </a>
         </div>
       </div>
     </header>
